@@ -64,10 +64,11 @@ const wesley = {
 
 | Project | What it does | Stack |
 |---|---|---|
+| [**ARTerapias**](https://portfolio.wesley-franco-dev.cloud/projetos/arterapias) | Room scheduling for a real therapy clinic with more therapists than rooms. The owner books from her phone, the database itself refuses a double booking, and the day's schedule copies straight into WhatsApp. It runs on Cloudflare's free tier, so it costs the client nothing per month. | Cloudflare Workers, D1, Access |
 | [**Amber Semijoias**](https://ambersemijoias.store) | Catalog for a real jewelry store that actually uses it. Each piece opens WhatsApp with its name already typed, and the store edits the catalog in a Google Sheet. | Next.js, Google Sheets API |
 | [**Happy Day**](https://happyday.wesley-franco-dev.cloud) | Anyone builds a gift website (the couple's song, albums, a letter, a retrospective) and pays once by Pix or card via Mercado Pago, no account needed. Photos have their location data stripped before they're saved. ([code](https://github.com/WesleyDevFranco/happydayVersaoLimpa)) | Next.js, TypeScript, SQLite, Mercado Pago |
 | [**Oraculum**](https://portfolio.wesley-franco-dev.cloud/projetos/oraculum) | Mobile PDF reader that opens files of doubtful origin safely (no embedded scripts, no clickable links) and loads a 3,000-page book without freezing. | React, Vite, Express, PDF.js |
 | **Acompanha-mentos** | Telegram bot that logs what I did during the day and hands back a report ready for my manager. The Fastify API has bearer token auth, per-IP rate limiting and schema validation on every route. | Node.js, grammY, Fastify, Drizzle ORM |
 | [**Esmero Odontologia**](https://portfolio.wesley-franco-dev.cloud/projetos/esmero) | Concept website for a dental clinic, designed before a single line of code. | Astro, GSAP, Lenis |
 
-All of it runs on a **VPS I set up and maintain myself**: Ubuntu, Nginx, PM2, SSL, SSH deploys and a firewall closed to anything that doesn't need to be open.
+Everything except ARTerapias runs on a **VPS I set up and maintain myself**: Ubuntu, Nginx, PM2, SSL, SSH deploys and a firewall closed to anything that doesn't need to be open.
